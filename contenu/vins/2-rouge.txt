@@ -1,0 +1,20 @@
+---
+nom: Rouge 2023
+couleur: rouge
+appellation: Côtes de Provence Sainte-Victoire
+cepages: Syrah, Grenache
+degre: 14 %
+prix_bouteille: 15 €
+prix_carton: 90 €
+distinction: 2 étoiles au Guide Hachette des vins 2027
+photo: rouge-2023.jpg
+---
+Vignes de 45 ans en moyenne, macération à froid, levures indigènes, puis douze mois d'élevage en fûts de chêne. 4 100 bouteilles seulement.
+
+## Dégustation
+
+Robe profonde cerise aux reflets violines, nez de fruits noirs et d'épices, bouche puissante et complexe.
+
+## À table
+
+À apprécier dès maintenant ou à garder jusqu'à huit ans. Carafer, servir autour de 15 °C.

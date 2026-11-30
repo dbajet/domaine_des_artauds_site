@@ -1,0 +1,106 @@
+/* Domaine des Artauds — maquette (issue #71). Couleurs : calcaire de la
+   Sainte-Victoire, terre de Provence, olivier ; une couleur par vin. */
+:root {
+  --fond: #f7f3ec;        /* calcaire clair */
+  --papier: #fffdf9;
+  --encre: #2b2620;
+  --doux: #6e655a;
+  --terre: #a4532f;       /* ocre rouge */
+  --olive: #5d6b3a;
+  --ligne: #e3dacb;
+  --rose: #e9a99a;
+  --rouge: #7a1f2b;
+  --blanc: #d8c47a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fond); color: var(--encre);
+       font: 400 17px/1.65 Inter, system-ui, sans-serif; }
+h1, h2, h3, .logo { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: .2em 0 .4em; }
+h2 { font-size: 2rem; margin: 1.4em 0 .5em; }
+h3 { font-size: 1.5rem; margin: .3em 0; }
+a { color: var(--terre); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+main.wrap { padding-bottom: 4rem; }
+
+/* en-tête */
+.top { background: var(--papier); border-bottom: 1px solid var(--ligne); position: sticky; top: 0; z-index: 10; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
+.logo { font-size: 1.7rem; text-decoration: none; color: var(--encre); }
+.logo small { display: block; font: 500 .7rem/1 Inter, sans-serif; letter-spacing: .12em;
+              text-transform: uppercase; color: var(--olive); margin-top: 4px; }
+nav a { margin-left: 1.6rem; text-decoration: none; color: var(--encre); font-weight: 500; font-size: .95rem; }
+nav a.on, nav a:hover { color: var(--terre); }
+.burger { display: none; font-size: 1.6rem; cursor: pointer; }
+
+/* bandeau d'accueil */
+.hero { position: relative; min-height: clamp(440px, 40vw, 78vh);   /* proche du format panoramique de la photo */ display: flex; align-items: flex-end; color: #fff; overflow: hidden; }
+.hero .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero .ph.hero-img { background: linear-gradient(160deg, #8fa3b8 0%, #c9b79a 45%, #6f7d45 75%, #4a5530 100%); }
+.hero::after { content: ""; position: absolute; inset: 0;
+               background: linear-gradient(90deg, rgba(20,15,10,.62) 0%, rgba(20,15,10,.35) 45%, transparent 70%); }
+.hero-txt { text-shadow: 0 1px 12px rgba(0,0,0,.45); }
+.hero-txt { position: relative; z-index: 1; padding-bottom: 4rem; max-width: 760px; margin-left: max(16px, calc((100vw - 1120px) / 2)); }
+.hero-txt p { font-size: 1.15rem; }
+.kicker { text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; font-weight: 600; color: var(--olive); margin: 0; }
+.hero .kicker { color: #f1e3c8; }
+
+.btn { display: inline-block; padding: .7em 1.3em; border-radius: 2px; background: var(--terre); color: #fff;
+       text-decoration: none; font-weight: 600; font-size: .95rem; margin: .3em .4em .3em 0; }
+.btn.ghost { background: transparent; border: 1.5px solid currentColor; color: inherit; }
+main .btn.ghost { color: var(--terre); }
+
+/* sections */
+.intro { max-width: 760px; margin: 3.5rem auto 1rem; font-size: 1.15rem; text-align: center; }
+.head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--ligne); margin-top: 3rem; }
+.head a { text-decoration: none; font-weight: 500; }
+.grille3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px; margin-top: 1.6rem; }
+.deux { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.texte { max-width: 68ch; }
+.lead { font-size: 1.1rem; color: var(--doux); }
+.date { color: var(--doux); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; margin: 0; }
+
+/* photos (et cadres de remplacement tant qu'une photo manque) */
+.ph { background: repeating-linear-gradient(45deg, #e9e1d3 0 14px, #e2d8c6 14px 28px);
+      display: flex; align-items: center; justify-content: center; color: var(--doux); font-size: .85rem; }
+.ph span { background: rgba(255,253,249,.85); padding: .3em .7em; border-radius: 2px; }
+.large { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.carre { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.vignette { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.bouteille { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+img.bouteille { object-fit: contain; background: #fff; padding: 16px 0; }   /* bouteille entière, sur fond blanc */
+
+/* vins */
+.vin, .actu, .carte-contact { background: var(--papier); border: 1px solid var(--ligne); }
+.vin > div, .actu > :not(a), .actu h3 { padding: 0 20px; }
+.actu h3 a { color: var(--encre); text-decoration: none; }
+.actu .date { padding-top: 14px; }
+.actu p:last-child, .vin > div > :last-child { padding-bottom: 20px; }
+.vin { border-top: 5px solid var(--c, var(--terre)); }
+.vin .kicker { margin-top: 18px; }
+.rose { --c: var(--rose); } .rouge { --c: var(--rouge); } .blanc { --c: var(--blanc); }
+.meta { color: var(--doux); font-size: .92rem; margin: .2em 0; }
+.prix { font-weight: 600; }
+.distinction { color: var(--terre); font-weight: 600; margin: .3em 0; }
+.fiche { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding: 2.5rem 0; border-bottom: 1px solid var(--ligne); }
+.fiche h2 { margin-top: .1em; color: var(--c); }
+.fiche .bouteille { border-top: 5px solid var(--c); }
+
+.carte-contact { padding: 8px 28px; }
+
+footer { background: var(--encre); color: #d9d0c2; padding: 2.5rem 0; font-size: .92rem; }
+footer a { color: #f1e3c8; }
+footer .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.labels { color: #b5c48a; }
+
+@media (max-width: 820px) {
+  .burger { display: block; }
+  nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--papier);
+        border-bottom: 1px solid var(--ligne); padding: .5rem 16px 1rem; }
+  nav a { display: block; margin: .6rem 0; }
+  #m:checked ~ nav { display: block; }
+  .deux, .fiche, footer .cols { grid-template-columns: 1fr; }
+  .fiche .bouteille { max-width: 260px; }
+}

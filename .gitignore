@@ -1,0 +1,12 @@
+# Site généré par build.py (reconstruit à chaque publication)
+public/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*~
+*.swp

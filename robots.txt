@@ -1,0 +1,3 @@
+# Maquette : ne pas indexer (le site public reste www.domaine-des-artauds.com).
+User-agent: *
+Disallow: /

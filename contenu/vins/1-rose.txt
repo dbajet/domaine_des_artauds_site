@@ -1,0 +1,19 @@
+---
+nom: Rosé 2025
+couleur: rose
+appellation: Côtes de Provence Sainte-Victoire
+cepages: Cinsault, Grenache, Syrah
+degre: 12 %
+prix_bouteille: 12,50 €
+prix_carton: 75 €
+photo: rose-2025.jpg
+---
+Issu de vignes de vingt ans en moyenne, vinifié pour 70 % en pressurage direct et pour 30 % par macération.
+
+## Dégustation
+
+Robe rose pâle aux reflets cerise, nez de fruits frais, bouche équilibrée et tendue.
+
+## À table
+
+À boire dans les deux ans, bien frais mais sans glaçons : à l'apéritif, ou avec une cuisine méditerranéenne, orientale ou asiatique.

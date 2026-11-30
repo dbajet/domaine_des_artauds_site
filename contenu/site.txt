@@ -1,0 +1,11 @@
+---
+vignerons: Philippe et Aline Payan, vignerons récoltants
+societe: SCEA Payan
+adresse: 668 Carraire des Artauds, 13100 Le Tholonet
+telephone: 06 63 64 31 75
+email: payan@domaine-des-artauds.com
+horaires: Habituellement ouvert le vendredi, le samedi et le lundi de 9h30 à 12h30 — sur rendez-vous de préférence.
+livraison: Livraison partout en France métropolitaine, offerte dès 18 bouteilles (panachage possible).
+facebook: https://www.facebook.com/domainedesartauds/
+instagram: https://www.instagram.com/domaine_des_artauds/
+---

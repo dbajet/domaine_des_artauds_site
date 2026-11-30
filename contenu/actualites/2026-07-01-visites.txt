@@ -1,0 +1,9 @@
+---
+titre: Nous vous attendons au domaine
+date: 2026-07-01
+resume: Dégustation et vente au domaine, sur rendez-vous : un simple SMS suffit.
+photo: domaine-cave.jpg
+---
+Tout l'été, nous vous recevons au domaine pour déguster nos trois cuvées.
+
+Envoyez-nous un SMS au 06 63 64 31 75 pour convenir d'un rendez-vous — voir la page [Visites & contact](contact.html).

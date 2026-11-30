@@ -1,0 +1,19 @@
+---
+nom: Blanc 2025
+couleur: blanc
+appellation: Côtes de Provence
+cepages: Rolle, Clairette
+degre: 12 %
+prix_bouteille: 17 €
+prix_carton: 102 €
+photo: blanc-2025.jpg
+---
+Vignes de 35 ans en moyenne, vendangées de nuit pour préserver la fraîcheur ; macération pré-fermentaire à froid, vinification et élevage en cuve. 3 200 bouteilles.
+
+## Dégustation
+
+Robe pâle aux reflets argentés, agrumes sur une trame exotique, bouche ample et équilibrée.
+
+## À table
+
+À boire dans les deux ans, frais sans glaçons, avec une viande blanche, des produits de la mer ou des fromages.

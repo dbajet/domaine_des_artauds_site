@@ -76,11 +76,10 @@ GitHub pour suivre la publication).
 ### Réglages à faire une seule fois
 
 1. Dépôt GitHub → **Settings → Pages → Source = GitHub Actions**.
-2. DNS : un enregistrement **CNAME → `dbajet.github.io.`** pour le nom servi.
-   Fait pour `maquette.domaine-des-artauds.edgy.world`. Le jour de la reprise,
-   chez OVH (zone `domaine-des-artauds.com`) : **supprimer** l'enregistrement
-   `A` de `maquette` vers 164.132.43.225, puis créer `maquette` en CNAME vers
-   `dbajet.github.io.`
+2. DNS : un enregistrement **CNAME → `domaine-des-artauds.github.io.`** pour le
+   nom servi. Le jour de la reprise, chez OVH (zone `domaine-des-artauds.com`) :
+   **supprimer** l'enregistrement `A` de `maquette` vers 164.132.43.225, puis
+   créer `maquette` en CNAME vers `domaine-des-artauds.github.io.`
 3. Settings → Pages → *Custom domain* = le nom du fichier `CNAME`, puis cocher
    **Enforce HTTPS** quand le certificat est émis (quelques minutes).
 4. Settings → Pages → *Verified domains* : ajouter le domaine (enregistrement
@@ -88,7 +87,8 @@ GitHub pour suivre la publication).
    puisse revendiquer un sous-domaine.
 
 Le domaine définitif (`www.domaine-des-artauds.com`) se branchera de la même
-façon le jour du basculement : CNAME `www` → `dbajet.github.io.`, et pour le
+façon le jour du basculement : CNAME `www` → `domaine-des-artauds.github.io.`,
+et pour le
 domaine nu quatre enregistrements `A` vers 185.199.108.153, 185.199.109.153,
 185.199.110.153 et 185.199.111.153.
 

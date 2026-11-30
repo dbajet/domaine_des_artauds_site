@@ -50,7 +50,14 @@ Photos attendues : `accueil.jpg`, `domaine-bastide.jpg`, `domaine-vignes.jpg`,
 
 Puis relancer `python build.py`.
 
-## Mise en ligne — https://maquette.domaine-des-artauds.com
+## Mise en ligne
+
+Adresse de test (en cours) : **https://maquette.domaine-des-artauds.edgy.world**
+Adresse prévue à la reprise : `https://maquette.domaine-des-artauds.com`
+
+Le nom servi est celui du fichier `CNAME` à la racine : un seul à la fois.
+Pour basculer, remplacer son contenu, pousser, et créer le `CNAME` DNS
+correspondant (voir « Réglages » ci-dessous).
 
 Le site est publié par **GitHub Pages** : à chaque `git push` sur `main`, GitHub
 reconstruit `public/` et le met en ligne (voir `.github/workflows/pages.yml`).
@@ -69,12 +76,16 @@ GitHub pour suivre la publication).
 ### Réglages à faire une seule fois
 
 1. Dépôt GitHub → **Settings → Pages → Source = GitHub Actions**.
-2. Chez OVH (zone DNS de `domaine-des-artauds.com`) : **supprimer**
-   l'enregistrement `A` de `maquette` vers 164.132.43.225, puis créer
-   `maquette` en **CNAME → `dbajet.github.io.`**
-3. Settings → Pages → *Custom domain* : `maquette.domaine-des-artauds.com`
-   (le fichier `CNAME` du dépôt le fait déjà), puis cocher **Enforce HTTPS**
-   quand le certificat est émis (quelques minutes).
+2. DNS : un enregistrement **CNAME → `dbajet.github.io.`** pour le nom servi.
+   Fait pour `maquette.domaine-des-artauds.edgy.world`. Le jour de la reprise,
+   chez OVH (zone `domaine-des-artauds.com`) : **supprimer** l'enregistrement
+   `A` de `maquette` vers 164.132.43.225, puis créer `maquette` en CNAME vers
+   `dbajet.github.io.`
+3. Settings → Pages → *Custom domain* = le nom du fichier `CNAME`, puis cocher
+   **Enforce HTTPS** quand le certificat est émis (quelques minutes).
+4. Settings → Pages → *Verified domains* : ajouter le domaine (enregistrement
+   `TXT` à poser chez le registrar) pour empêcher qu'un autre compte GitHub
+   puisse revendiquer un sous-domaine.
 
 Le domaine définitif (`www.domaine-des-artauds.com`) se branchera de la même
 façon le jour du basculement : CNAME `www` → `dbajet.github.io.`, et pour le
